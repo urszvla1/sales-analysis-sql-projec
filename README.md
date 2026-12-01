@@ -1,4 +1,5 @@
 **Sales Analysis SQL Project**
+
 **Project Overview**
 This project presents a complete sales analytics workflow built using PostgreSQL.
 
