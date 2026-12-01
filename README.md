@@ -1,8 +1,8 @@
-Sales Analysis SQL Project
-Project Overview
+**Sales Analysis SQL Project**
+**Project Overview**
 This project presents a complete sales analytics workflow built using PostgreSQL.
 
-Project Workflow
+**Project Workflow**
 The project follows a complete analytical pipeline:
 
 Raw data (supermarket_sales.csv) was cleaned and standardised using Python (00_sales_data_cleanup.py).
@@ -30,7 +30,7 @@ sales trend analysis,
 cohort analysis,
 customer retention analysis.
 
-Technologies:
+**Technologies:**
 PostgreSQL
 SQL
 Python (pandas)
@@ -38,7 +38,7 @@ ETL
 Window Functions
 Cohort Analysis
 
-Repository Structure
+**Repository Structure**
 00_sales_data_cleanup.py
 01_staging_table.sql
 02_before_ETL_checks.sql
